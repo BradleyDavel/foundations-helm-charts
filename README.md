@@ -1,4 +1,23 @@
-# FOUNDATIONS: Helm Charts
+<p align="center">
+  <img src="docs/assets/foundations-brick.webp" width="148" alt="Foundations">
+</p>
+
+<h1 align="center">FOUNDATIONS · Helm Charts</h1>
+
+<p align="center">A reusable Helm chart for deploying Kubernetes services.</p>
+
+<p align="center">
+  <a href="#render-the-chart"><img src="https://img.shields.io/badge/Helm-Kubernetes-0f1689?style=flat-square" alt="Helm · Kubernetes"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <strong>English</strong> &nbsp;·&nbsp; <a href="docs/README.es.md">Español</a> &nbsp;·&nbsp; <a href="docs/README.fr.md">Français</a> &nbsp;·&nbsp; <a href="docs/README.pt-BR.md">Português (Brasil)</a> &nbsp;·&nbsp; <a href="docs/README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
+  <a href="#render-the-chart">Render the chart</a> &nbsp;·&nbsp; <a href="#values-sections">Values reference</a> &nbsp;·&nbsp; <a href="#contributing">Contributing</a>
+</p>
 
 A foundational building block in the **FOUNDATIONS** infrastructure-as-code series.
 
@@ -114,3 +133,7 @@ region=uk env=dev helmfile template
 ```
 
 The defaults are `uk` and `dev` when the variables are not provided.
+
+## Contributing
+
+Pull requests are welcome. Describe what changes and how you verified it. [Browse pull requests and start a new one](https://github.com/BradleyDavel/foundations-helm-charts/pulls).
