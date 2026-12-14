@@ -25,6 +25,8 @@ A foundational building block in the **FOUNDATIONS** infrastructure-as-code seri
 
 A reusable Helm chart for deploying a service with common Kubernetes resources already supported and ready to configure.
 
+For AI-assisted Helm chart development, use [chart-craft](https://github.com/BradleyDavel/foundations-skills/tree/main/skills/chart-craft), part of the Foundations Skills stack.
+
 ## How it works
 
 Every resource is:
